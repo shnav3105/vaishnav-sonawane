@@ -1,6 +1,6 @@
 Name: Vaishnav Sonawane
 Email: vaiyt3105@gmail.com
-Video: to be added
+Video: https://drive.google.com/file/d/1R3bRwwdyTugrM318QcfrBL5saXmis3Z4/view?usp=sharing
 Run: `python check.py <path-to-pack-folder>`
 
 # Ridgeline station checker
