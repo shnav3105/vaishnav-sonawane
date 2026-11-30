@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ridgeline network health: 1 Mar to 11 Apr 2025</title>
+<style>
+@page { size: A4; margin: 12mm 14mm }
+:root { --ink:#22201c; --mute:#6d675d; --paper:#fbf9f4; --rule:#d9d2c3; --ok:#e3ecd9; --fix:#f6e8bf; --part:#f5dcc3; --drop:#efc3b8; --acc:#9b3d22 }
+* { box-sizing:border-box }
+body { margin:0; background:#ddd8cc; font:9.6pt/1.38 "Charter","Georgia","Iowan Old Style",serif; color:var(--ink) }
+.page { width:210mm; min-height:297mm; margin:0 auto; background:var(--paper); padding:13mm 14mm }
+@media print { body { background:none } .page { width:auto; min-height:0; padding:0; margin:0; background:none } }
+h1 { font:700 17pt/1.15 "Georgia",serif; margin:0 0 1mm; letter-spacing:-.2px }
+.sub { color:var(--mute); font-size:8.6pt; margin:0 0 3.5mm }
+.bl { border-left:3px solid var(--acc); padding:1mm 0 1mm 3.5mm; margin:0 0 4mm; font-size:10.4pt }
+h2 { font:700 8pt/1 "Helvetica Neue",Arial,sans-serif; letter-spacing:.09em; text-transform:uppercase; color:var(--acc); margin:4mm 0 1.6mm }
+table { border-collapse:collapse; width:100%; font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.3pt; table-layout:fixed }
+th, td { border:1px solid var(--paper); padding:.9mm 1.4mm; vertical-align:top; text-align:left; line-height:1.22 }
+thead th { font-size:7pt; color:var(--mute); font-weight:600; border-bottom:1px solid var(--rule) }
+tbody th { width:38mm; font-weight:400; background:none; border-bottom:1px solid var(--rule) }
+tbody th b { font-weight:700 } tbody th em { display:block; font-style:normal; color:var(--acc); font-size:6.6pt }
+td b { font-size:9pt; display:block; line-height:1 } td span { display:block; margin-top:.6mm; font-size:6.5pt; color:#3d382f }
+td.ok { background:var(--ok) } td.fix { background:var(--fix) } td.part { background:var(--part) } td.drop { background:var(--drop) }
+.key { font:6.8pt "Helvetica Neue",Arial,sans-serif; color:var(--mute); margin:1.2mm 0 0 }
+.cols { display:grid; grid-template-columns:1.08fr 1fr; gap:6mm; align-items:start }
+.visit { border:1.5px solid var(--ink); padding:3mm 3.5mm; background:#fff }
+.visit h3 { margin:0 0 1.5mm; font:700 12pt/1.15 "Georgia",serif }
+.visit ol { margin:1.5mm 0 0; padding-left:4.3mm } .visit li { margin:0 0 1.2mm }
+p { margin:0 0 2mm } small, .small { font-size:8pt; color:var(--mute) }
+svg { display:block } .g { stroke:var(--rule); stroke-width:.5 } .ax { font:6.5px "Helvetica Neue",Arial,sans-serif; fill:var(--mute) }
+.band { fill:#cfc8b8; opacity:.55 } .s4 { fill:none; stroke:var(--acc); stroke-width:1.6 } .mark { stroke:var(--ink); stroke-width:.6; stroke-dasharray:2 2 }
+.lab { font:6.8px "Helvetica Neue",Arial,sans-serif; fill:var(--ink) } .s4t { fill:var(--acc); font-weight:700 }
+.cap { font:7pt/1.3 "Helvetica Neue",Arial,sans-serif; color:var(--mute); margin:1mm 0 0 }
+.then { font-size:8.8pt; margin-top:2mm } .then b { font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.2pt; letter-spacing:.04em }
+</style></head><body><div class="page">
+<h1>Network health check: what to trust, and where to send the technician</h1>
+<p class="sub">Ridgeline Schools Weather Network · 8 stations · logger data 1 March – 11 April 2025 · prepared for the network coordinator</p>
+<p class="bl"><b>Short version:</b> six of the eight stations are fit for the spring summary, with small gaps listed below.
+Two readings are not: <b>S04’s daytime temperature</b> (it has been drifting warm since mid-March and is still getting worse) and
+<b>S07’s wind</b> since 26 March (about a quarter of what it should read). <b>Send the technician to S04.</b></p>
+
+<h2>1 · Can each reading go in the spring summary?</h2>
+<table><thead><tr><th></th><th>Temperature</th><th>Humidity</th><th>Pressure</th><th>Wind</th><th>Rain</th><th>Sunshine</th></tr></thead><tbody><tr><th><b>S01</b> Saddle Ridge<em></em></th><td class="ok"><b>✓</b><span>good, but 8 °C colder: real, it is a mountain hut</span></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td></tr><tr><th><b>S02</b> North Mesa<em></em></th><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="fix"><b>~</b><span>good to 21 Mar; after, 6.6 hPa high (correctable)</span></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td></tr><tr><th><b>S03</b> Valley Library<em></em></th><td class="part"><b>◐</b><span>lost 3½ days + 4 spikes</span></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td></tr><tr><th><b>S04</b> Foothills Garden<em></em></th><td class="drop"><b>✕</b><span>sunny hours from 14 Mar too warm, growing</span></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="part"><b>◐</b><span>lost 29 Mar–2 Apr</span></td><td class="ok"><b>✓</b></td></tr><tr><th><b>S05</b> Eastside Rec<em>Sheet position 20 km off</em></th><td class="ok"><b>✓</b></td><td class="part"><b>◐</b><span>lost 7–11 Mar</span></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td></tr><tr><th><b>S06</b> South Hills Fire<em>Clock 6 h behind</em></th><td class="fix" colspan="6"><b>~</b><span>All six readings are fine once 6 h is added to the timestamps from 24 Mar 16:10 UTC on.</span></td></tr><tr><th><b>S07</b> Riverbend Farm<em></em></th><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="fix"><b>~</b><span>from 26 Mar reads ¼ (fix ×4, unconfirmed)</span></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td></tr><tr><th><b>S08</b> Plains Grange<em>Gap 16–18 Mar; 5 Apr twice</em></th><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td><td class="ok"><b>✓</b></td></tr></tbody></table>
+<p class="key"><b>✓</b> use as is &nbsp; <b>~</b> usable after a stated correction &nbsp; <b>◐</b> usable apart from the lost period &nbsp; <b>✕</b> leave out. Nothing else in the six weeks looked wrong; S01’s snow-covered panel and the 30 March “snowed in” visit left no mark on the data.</p>
+
+<div class="cols">
+<div>
+<h2>2 · The one visit next week</h2>
+<div class="visit"><h3>S04, Foothills Community Garden. One hour.</h3>
+<p style="margin:0">Temperature is the number the summary leads with, and S04 is the only station where it is wrong in a way nobody can fix afterwards.</p>
+<ol>
+<li><b>First, 5 minutes at midday in full sun:</b> hold a hand thermometer in the shade next to the shield and compare. Expect the logger to read about 4 °C warmer.</li>
+<li><b>Then look at the shield</b>: paint on the louvres or the bracket, slats stuck together, the shield now sitting against the freshly painted white post.</li>
+<li><b>Fix it:</b> clean or replace the shield; move it off the post if it touches; re-check at the next sunny noon.</li>
+<li>Spare time: look in the rain funnel again (it blocked once, 29 Mar – 2 Apr).</li>
+</ol></div>
+<p class="then"><b>NEXT BEST</b> S03 (temperature dropped out four times, once for 3½ days: likely a loose cable, but each drop is easy to spot and leave out) and S07 (wind can be rescaled in the office once someone has compared it with a handheld anemometer).</p>
+</div>
+<div>
+<h2>Why S04, in one picture</h2>
+<svg viewBox="0 0 360 150" width="100%" role="img" aria-label="S04 midday temperature minus the other stations, by day">
+<line x1="30" x2="352" y1="128.0" y2="128.0" class="g"/><text x="26" y="131.0" class="ax" text-anchor="end">-2</text><line x1="30" x2="352" y1="98.5" y2="98.5" class="g"/><text x="26" y="101.5" class="ax" text-anchor="end">+0</text><line x1="30" x2="352" y1="69.0" y2="69.0" class="g"/><text x="26" y="72.0" class="ax" text-anchor="end">+2</text><line x1="30" x2="352" y1="39.5" y2="39.5" class="g"/><text x="26" y="42.5" class="ax" text-anchor="end">+4</text><line x1="30" x2="352" y1="10.0" y2="10.0" class="g"/><text x="26" y="13.0" class="ax" text-anchor="end">+6</text><path d="M30.0,58.6 L37.9,34.9 L45.7,76.4 L53.6,75.0 L61.4,77.1 L69.3,-13.2 L77.1,19.2 L85.0,53.9 L92.8,73.9 L100.7,73.2 L108.5,62.1 L116.4,82.7 L124.2,79.4 L132.1,69.0 L140.0,77.9 L147.8,61.7 L155.7,87.6 L163.5,86.2 L171.4,75.9 L179.2,53.9 L187.1,89.6 L194.9,76.3 L202.8,76.3 L210.6,81.0 L218.5,81.9 L226.3,64.6 L234.2,75.8 L242.0,77.4 L249.9,67.2 L257.8,33.3 L265.6,23.0 L273.5,71.4 L281.3,86.6 L289.2,78.5 L297.0,89.1 L304.9,73.1 L312.7,81.7 L320.6,81.1 L328.4,79.9 L336.3,75.7 L344.1,63.9 L352.0,63.8 L352.0,123.3 L344.1,118.4 L336.3,121.0 L328.4,132.3 L320.6,125.7 L312.7,125.7 L304.9,123.0 L297.0,117.3 L289.2,117.4 L281.3,138.8 L273.5,125.1 L265.6,125.1 L257.8,131.9 L249.9,121.3 L242.0,132.4 L234.2,133.4 L226.3,118.0 L218.5,112.0 L210.6,139.0 L202.8,114.3 L194.9,119.2 L187.1,128.1 L179.2,132.2 L171.4,130.8 L163.5,137.9 L155.7,126.2 L147.8,125.5 L140.0,131.2 L132.1,130.4 L124.2,110.9 L116.4,122.0 L108.5,138.8 L100.7,118.8 L92.8,118.3 L85.0,136.2 L77.1,117.5 L69.3,110.2 L61.4,107.9 L53.6,117.2 L45.7,113.8 L37.9,121.9 L30.0,124.2 Z" class="band"/><path d="M30.0,96.3 L37.9,106.3 L45.7,92.5 L53.6,103.4 L61.4,94.8 L69.3,109.5 L77.1,110.2 L85.0,106.5 L92.8,53.6 L100.7,94.0 L108.5,79.2 L116.4,95.4 L124.2,92.0 L132.1,121.3 L140.0,90.3 L147.8,68.2 L155.7,84.7 L163.5,98.5 L171.4,77.4 L179.2,73.4 L187.1,66.8 L194.9,65.0 L202.8,72.7 L210.6,82.9 L218.5,68.9 L226.3,67.4 L234.2,70.9 L242.0,61.5 L249.9,88.3 L257.8,71.1 L265.6,70.9 L273.5,52.0 L281.3,80.7 L289.2,66.7 L297.0,75.9 L304.9,76.7 L312.7,60.8 L320.6,53.4 L328.4,49.9 L336.3,31.6 L344.1,30.8 L352.0,3.3" class="s4"/>
+<line x1="140.0" x2="140.0" y1="10" y2="128" class="mark"/>
+<text x="143.0" y="18" class="lab">fence &amp; post repainted</text>
+<text x="350.0" y="-2.7" class="lab s4t" text-anchor="end">S04</text><text x="30.0" y="142" class="ax" text-anchor="middle">1 Mar</text><text x="85.0" y="142" class="ax" text-anchor="middle">8 Mar</text><text x="140.0" y="142" class="ax" text-anchor="middle">15 Mar</text><text x="194.9" y="142" class="ax" text-anchor="middle">22 Mar</text><text x="249.9" y="142" class="ax" text-anchor="middle">29 Mar</text><text x="304.9" y="142" class="ax" text-anchor="middle">5 Apr</text></svg>
+<p class="cap">Midday temperature at S04 minus what the other stations say it should be (red), against the spread of the other seven (grey). Until mid-March S04 sits inside the pack. Afterwards it climbs to <b>+4.7 °C</b>. At night it is still normal, which points at the sun on the shield, not at the weather.</p>
+<h2>Housekeeping, no visit needed</h2>
+<p class="small"><b>S06</b> logger clock has run 6 hours behind since the battery swap on 24 March (it shows local time): add 6 h to those rows.
+<b>S02</b> pressure reads 6.6 hPa high since the board swap on 21 March: subtract it, or recalibrate when someone is passing.
+<b>S05</b> install sheet puts the station 20 km too far south.
+<b>S08</b> drop the repeated 5 April; 16–18 March is simply missing.</p>
+</div></div>
+</div></body></html>
