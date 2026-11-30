@@ -6,6 +6,8 @@ I would prioritise S04 because its temperature readings have been getting increa
 
 ## 2. My least certain call
 
+I would exclude S04's temperature readings from around 14 March because the readings started getting unusually high during sunny hours. The red line in the report moves away from the other stations, while the night readings remain almost unchanged. This could be related to the shield heating up in sunlight, especially since the maintenance log mentions that its supporting post was repainted on 15 March. However, the comparison is based on stations at different elevations, so the height correction might also affect the results, and the exact starting date is only an estimate. To be sure, I would take a reading with a separate thermometer in a shaded spot next to the shield at midday and compare the two values. Thats what's happening
+
 ## 3. Where the AI was wrong
 
 ## 4. Next year
