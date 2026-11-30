@@ -33,7 +33,7 @@ def path(v):
 band = "M" + " L".join(f"{x(i):.1f},{y(a):.1f}" for i, a in enumerate(hi) if np.isfinite(a)) + \
        " L" + " L".join(f"{x(i):.1f},{y(a):.1f}" for i, a in reversed(list(enumerate(lo))) if np.isfinite(a)) + " Z"
 ticks = "".join(f'<line x1="{L}" x2="{W-R_}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="g"/><text x="{L-4}" y="{y(v)+3:.1f}" class="ax" text-anchor="end">{v:+d}</text>' for v in (-2, 0, 2, 4, 6))
-xl = "".join(f'<text x="{x(i):.1f}" y="{H-8}" class="ax" text-anchor="middle">{days[i]:%-d %b}</text>' for i in range(0, len(days), 7))
+xl = "".join(f'<text x="{x(i):.1f}" y="{H-8}" class="ax" text-anchor="middle">{days[i].day} {days[i]:%b}</text>' for i in range(0, len(days), 7))
 paint = list(days).index(pd.Timestamp("2025-03-15"))
 chart = f'''<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="S04 midday temperature minus the other stations, by day">
 {ticks}<path d="{band}" class="band"/><path d="{path(s4)}" class="s4"/>
@@ -53,7 +53,7 @@ for s in meta.index:
     for c, _ in CHS:
         put(s, c, "ok", "good")
 put("S01", "temp_c", "ok", "good, but 8 °C colder: real, it is a mountain hut")
-put("S02", "pressure_hpa", "fix", "good to 21 Mar; after, 6.6 hPa high (correctable)")
+put("S02", "pressure_hpa", "fix", "good to 21 Mar; after, 6.4 hPa high (correctable)")
 put("S03", "temp_c", "part", "lost 3½ days + 4 spikes")
 put("S04", "temp_c", "drop", "sunny hours from 14 Mar too warm, growing")
 put("S04", "rain_mm", "part", "lost 29 Mar–2 Apr")
@@ -96,7 +96,7 @@ table {{ border-collapse:collapse; width:100%; font-family:"Helvetica Neue",Aria
 th, td {{ border:1px solid var(--paper); padding:.9mm 1.4mm; vertical-align:top; text-align:left; line-height:1.22 }}
 thead th {{ font-size:7pt; color:var(--mute); font-weight:600; border-bottom:1px solid var(--rule) }}
 tbody th {{ width:38mm; font-weight:400; background:none; border-bottom:1px solid var(--rule) }}
-tbody th b {{ font-weight:700 }} tbody th em {{ display:block; font-style:normal; color:var(--acc); font-size:6.6pt }}
+tbody th b {{ font-weight:700 }} tbody th em {{ display:block; font-style:normal; color:var(--acc); font-size:6.4pt }}
 td b {{ font-size:9pt; display:block; line-height:1 }} td span {{ display:block; margin-top:.6mm; font-size:6.5pt; color:#3d382f }}
 td.ok {{ background:var(--ok) }} td.fix {{ background:var(--fix) }} td.part {{ background:var(--part) }} td.drop {{ background:var(--drop) }}
 .key {{ font:6.8pt "Helvetica Neue",Arial,sans-serif; color:var(--mute); margin:1.2mm 0 0 }}
@@ -140,10 +140,10 @@ Two readings are not: <b>S04’s daytime temperature</b> (it has been drifting w
 <p class="cap">Midday temperature at S04 minus what the other stations say it should be (red), against the spread of the other seven (grey). Until mid-March S04 sits inside the pack. Afterwards it climbs to <b>+4.7 °C</b>. At night it is still normal, which points at the sun on the shield, not at the weather.</p>
 <h2>Housekeeping, no visit needed</h2>
 <p class="small"><b>S06</b> logger clock has run 6 hours behind since the battery swap on 24 March (it shows local time): add 6 h to those rows.
-<b>S02</b> pressure reads 6.6 hPa high since the board swap on 21 March: subtract it, or recalibrate when someone is passing.
+<b>S02</b> pressure reads 6.4 hPa high since the board swap on 21 March: subtract it, or recalibrate when someone is passing.
 <b>S05</b> install sheet puts the station 20 km too far south.
 <b>S08</b> drop the repeated 5 April; 16–18 March is simply missing.</p>
 </div></div>
 </div></body></html>'''
-open("report.html", "w").write(html)
+open("report.html", "w", encoding="utf-8").write(html)
 print("report.html written")
