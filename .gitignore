@@ -1,0 +1,6 @@
+data/
+gps/
+*.nmea
+__pycache__/
+stations.csv
+maintenance_log.md
