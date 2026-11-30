@@ -10,6 +10,14 @@ I would exclude S04's temperature readings from around 14 March because the read
 
 ## 3. Where the AI was wrong
 
+1. S04 Temperature Detection
+
+In the first attempt, the AI identified 7 April as the starting date for the S04 temperature issue. This looked reasonable because the readings were clearly getting higher, but it didn't match the maintenance log, which mentioned repainting on 15 March. When I checked the weekly temperature values, I noticed the bias was already present in mid-March. After changing the detection method to account for a gradual increase with sunshine, the start date was identified as 14 March instead.
+
+2. S07 Wind Speed Change
+
+The AI initially suggested 26 March at 01:40 as the time of the wind speed change. Another attempt even gave 10 April at 05:50. Both results looked like valid timestamps, but they didn't match the actual drop in the readings around midday on 26 March. I cross-checked the data with the maintenance log, which confirmed that the anemometer was replaced on 26 March. This helped me realise that the AI's detection was incorrect.
+
 ## 4. Next year
 
 ## 5. By hand
