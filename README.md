@@ -1,6 +1,6 @@
-Name: <YOUR FULL NAME>
-Email: <YOUR EMAIL>
-Video: <UNLISTED VIDEO LINK>
+Name: Vaishnav Sonawane
+Email: vaiyt3105@gmail.com
+Video: to be added
 Run: `python check.py <path-to-pack-folder>`
 
 # Ridgeline station checker
